@@ -35,3 +35,8 @@ class DatetimeRange(NamedTuple):
 def test(time_range: DatetimeRange):
   print(time_range.start, time_range.end)
 ```
+
+
+## 布局
+
+用简单的表格？
