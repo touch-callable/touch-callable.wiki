@@ -36,6 +36,10 @@ def test(time_range: DatetimeRange):
   print(time_range.start, time_range.end)
 ```
 
+### 同一个表格有多个按钮
+
+一样的函数签名不同的函数名，再通过配置的方式实现。
+
 
 ## 布局
 
