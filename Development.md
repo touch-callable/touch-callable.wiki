@@ -10,4 +10,4 @@ pip install -e .
 ### 环境要求
 
 * node 12.3.1
-* Python 3.6 及以上
+* Python 3.6 或者 3.7
